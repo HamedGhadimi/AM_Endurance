@@ -344,3 +344,16 @@ $am-hero-text: #3d4752;
     border-color: $am-hero-text;
   }
 }
+
+/* ==========================================================================
+   Wider layout: footer and header-image text match the 1440px body
+   The theme caps these at $x-large (1280px) instead of $max-width.
+   Same breakpoint as the theme; $x-large itself is unchanged.
+   ========================================================================== */
+
+.page__footer footer,
+.page__hero--overlay .wrapper {
+  @include breakpoint($x-large) {
+    max-width: $max-width;
+  }
+}
