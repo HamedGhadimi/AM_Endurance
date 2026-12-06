@@ -22,24 +22,13 @@
   description: "What to measure on a printed powder bed fusion part, and how: an overview organized by measurand, followed by maps for individual techniques."
   entries:
     - post: /characterizing-printed-part-overview/
-    - title: "Dimensional Measurement & CMM"
+    - post: /characterizing-printed-part-geometry-surface-metrology/
+    - title: "Non-Destructive Evaluation"
       status: planned
       topic: "Inspection & Characterization"
-    - title: "Surface Roughness"
-      status: planned
-      topic: "Inspection & Characterization"
-    - title: "Porosity & Micro-CT"
-      status: planned
-      topic: "Inspection & Characterization"
-    - title: "Metallography & Micrographs"
-      status: planned
-      topic: "Inspection & Characterization"
-    - title: "SEM & EBSD"
+    - title: "Metallography, Microscopy & Residual Stress"
       status: planned
       topic: "Inspection & Characterization"
     - title: "Chemical Analysis"
-      status: planned
-      topic: "Inspection & Characterization"
-    - title: "Residual Stress Measurement"
       status: planned
       topic: "Inspection & Characterization"
