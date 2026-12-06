@@ -5,6 +5,10 @@ search: false
 
 @charset "utf-8";
 
+/* Theme overrides: must come BEFORE the theme imports, because the theme's
+   variables use !default and only apply when not already set. */
+$max-width: 1440px; // page container width (theme default: 1280px)
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
