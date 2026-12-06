@@ -5,6 +5,8 @@ additive manufacturing (powder bed fusion). Owner: Hamed Ghadimi.
 
 Hosting: classic GitHub Pages, deployed from `main`. Jekyll version pinned by
 the `github-pages` gem (currently 3.10.x). Theme: Minimal Mistakes via `remote_theme`.
+Served at the custom domain https://am-endurance.com (`CNAME` file at the
+repo root) with an empty `baseurl`. Local preview: http://127.0.0.1:4000/
 
 Project Phoenix: staged site rebuild. The master plan lives in Hamed's
 claude.ai Project; each session Hamed pastes a brief.
