@@ -5,6 +5,10 @@ search: false
 
 @charset "utf-8";
 
+/* Theme overrides: must come BEFORE the theme imports, because the theme's
+   variables use !default and only apply when not already set. */
+$max-width: 1440px; // page container width (theme default: 1280px)
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
@@ -338,5 +342,18 @@ $am-hero-text: #3d4752;
   .btn:first-child:focus {
     background-color: $am-hero-text;
     border-color: $am-hero-text;
+  }
+}
+
+/* ==========================================================================
+   Wider layout: footer and header-image text match the 1440px body
+   The theme caps these at $x-large (1280px) instead of $max-width.
+   Same breakpoint as the theme; $x-large itself is unchanged.
+   ========================================================================== */
+
+.page__footer footer,
+.page__hero--overlay .wrapper {
+  @include breakpoint($x-large) {
+    max-width: $max-width;
   }
 }

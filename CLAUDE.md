@@ -13,6 +13,10 @@ claude.ai Project; each session Hamed pastes a brief.
 
 - Work only on `phoenix`. Never commit to, push, or merge into `main`.
   Never force-push.
+- Exception: when a brief asks, create a short-lived `article/*` or
+  `style/*` branch from an up-to-date `main`, push it, and let Hamed
+  merge it by pull request. Still never commit to or push `main`
+  directly.
 - Never change the visible body text of articles in `_posts/`. Front
   matter and non-visible markup change only when a brief says so.
 - Use only plugins supported by GitHub Pages.
