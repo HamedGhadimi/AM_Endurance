@@ -12,9 +12,7 @@
   entries:
     - post: /melt-pool-lpbf-formation-dynamics/
     - post: /melt-pool-instability-lpbf-ejecta-defect-genesis/
-    - title: "Melt Pool to As-Built Microstructure"
-      status: planned
-      topic: "Materials & Microstructure"
+    - post: /melt-pool-solidification-lpbf-microstructure-residual-stress/
 
 - id: inspection
   title: "Inspection & Characterization"
