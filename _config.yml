@@ -1,9 +1,8 @@
 # Site settings (this is a comment)
 title: AM Endurance
 description: "Interactive, source-traced knowledge maps of powder bed fusion, for ever-learning materials & process engineers and researchers."
-url: "https://hamedghadimi.github.io"
-baseurl: "/AM_Endurance"
-copyright_url: "https://hamedghadimi.github.io/AM_Endurance/"  # footer copyright link (theme defaults to url)
+url: "https://am-endurance.com"
+baseurl: ""  # served at the domain root (custom domain; see CNAME)
 remote_theme: mmistakes/minimal-mistakes@4.28.1
 plugins:
   - jekyll-remote-theme
