@@ -10,3 +10,6 @@ vendor/
 
 # macOS
 .DS_Store
+
+# Incoming file deliveries (copied into place, then deleted)
+/_incoming/
