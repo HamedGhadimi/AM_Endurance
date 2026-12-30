@@ -1,4 +1,4 @@
-/* Portolan reader: shows maps/NAME.json for an address ending in ?map=NAME. Needs portolan.js first.
+/* Portolan reader 1.1: shows maps/NAME.json for an address ending in ?map=NAME. Needs portolan.js first.
    Optional: &theme=light or &theme=dark; without it the page follows the visitor's device. */
 const ask=new URLSearchParams(location.search),root=document.documentElement,C=document.body.classList;
 let framed=true,awake=false,hintT=0;try{framed=window.self!==window.top}catch{}
@@ -24,5 +24,5 @@ const mac=/Mac|iP/.test(navigator.platform);$('hint').textContent=`Click the map
 wheelZooms=e=>{if(!framed||isFull()||awake||e.ctrlKey||e.metaKey)return true;$('hint').classList.add('on');clearTimeout(hintT);hintT=setTimeout(()=>$('hint').classList.remove('on'),1100);return false};
 $('map').addEventListener('pointerdown',()=>{awake=true;$('hint').classList.remove('on')});root.addEventListener('pointerleave',()=>awake=false);
 
-(async()=>{const id=ask.get('map')||DEFAULT_MAP;try{if(!/^[\w-]+$/.test(id))throw 0;const[r]=await Promise.all([fetch(`maps/${id}.json`),fontsReady()]);if(!r.ok)throw 0;const m=await r.json();if(!m.portolan)throw 0;
+(async()=>{const id=ask.get('map')||DEFAULT_MAP;try{if(!/^[\w-]+$/.test(id))throw 0;const[r]=await Promise.all([fetch(`maps/${id}.json`,{cache:'no-cache'}),fontsReady()]);if(!r.ok)throw 0;const m=await r.json();if(!m.portolan)throw 0;
   document.title=m.title;await openMap(m)}catch{$('title').textContent='This map could not be loaded';say(id?`There is no map called "${id}" here.`:'The address does not name a map.')}})();

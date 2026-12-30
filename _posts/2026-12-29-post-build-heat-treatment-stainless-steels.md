@@ -53,7 +53,7 @@ The objective of this project is to help an engineer choose a heat treatment for
 ## Explore the Interactive Map
 ------
 
-The map reads from left to right. Click an element to read it and see what it connects to. The three small rectangles above a label show which families it applies to; the legend explains the order.
+The map reads from left to right. Click an element to read it and see what it connects to. The small numbered circles above a label show which families it applies to. Click a circle, or its entry in the legend, to highlight every element in that family.
 
 <p style="text-align:left;">
   <a href="/portolan/?map=stainless-steel-heat-treatment"
