@@ -68,3 +68,8 @@ defaults:
       layout: map  # = theme `single` + series box (see _layouts/map.html)
       author_profile: true
       toc_sticky: true  # keep the "Contents" box in view while scrolling
+  # Portolan map reader: static files (no front matter), kept out of sitemap.xml
+  - scope:
+      path: "portolan"
+    values:
+      sitemap: false
