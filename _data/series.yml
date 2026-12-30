@@ -30,3 +30,35 @@
     - title: "Chemical Analysis"
       status: planned
       topic: "Inspection & Characterization"
+
+- id: as-built-microstructure
+  title: "As-Built Microstructure"
+  url: /series/as-built-microstructure/
+  description: "Four maps of the state a printed part is in before any heat treatment, one alloy family at a time: stainless steels, then titanium, aluminum and nickel alloys."
+  entries:
+    - post: /as-built-microstructural-state-stainless-steel/
+    - title: "As-Built Titanium Alloy Microstructure"
+      status: planned
+      topic: "Materials & Microstructure"
+    - title: "As-Built Aluminum Alloy Microstructure"
+      status: planned
+      topic: "Materials & Microstructure"
+    - title: "As-Built Nickel Alloy Microstructure"
+      status: planned
+      topic: "Materials & Microstructure"
+
+- id: heat-treatment
+  title: "Post-Build Heat Treatment"
+  url: /series/heat-treatment/
+  description: "Four maps that ask the same questions of one alloy family at a time: which heat treatment does a printed part need, and what does it change? Stainless steels first, then titanium, aluminum and nickel alloys."
+  entries:
+    - post: /post-build-heat-treatment-stainless-steels/
+    - title: "Titanium Alloy Heat Treatment"
+      status: planned
+      topic: "Post-Processing"
+    - title: "Aluminum Alloy Heat Treatment"
+      status: planned
+      topic: "Post-Processing"
+    - title: "Nickel Alloy Heat Treatment"
+      status: planned
+      topic: "Post-Processing"

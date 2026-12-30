@@ -32,7 +32,7 @@ knowledge_map:
 {%- comment -%} c) Browse by series {%- endcomment -%}
 <section class="am-home-section" aria-labelledby="browse-by-series">
 <h2 id="browse-by-series">Browse by series</h2>
-<div class="am-grid am-grid--3">
+<div class="am-grid">
 {%- for am_s in site.data.series %}
 {% include am/series-card.html series=am_s level=3 %}
 {%- endfor %}

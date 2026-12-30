@@ -19,8 +19,6 @@
 - id: post-processing
   name: "Post-Processing"
   description: "Heat treatment and other steps after the build."
-  planned:
-    - "Post-Build Heat Treatment of Steels"
 - id: inspection-characterization
   name: "Inspection & Characterization"
   description: "What to measure on a printed part, and how."
