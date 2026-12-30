@@ -19,9 +19,9 @@ header:
 ## Introduction
 ------
 
-Put a printed 316L part through the same furnace cycle as a wrought one and the result can surprise you. In one set of one-hour anneals, L-PBF 316L kept its as-built grains up to about 800–1000 °C, and new grains appeared only at about 1100 °C; heavily cold-rolled 316L recrystallizes near 800 °C. In another study, treatment at 1100–1200 °C cut its pitting potential in chloride solution by almost 300 mV. And even after solution treatment, 17-4PH built from nitrogen-atomized powder met the H900 hardness requirement only when it was aged near 680 °C, not at the standard 482 °C.
+Put a printed 316L part through the same furnace cycle as a wrought one and the result can surprise you. In one set of one-hour anneals, L-PBF 316L kept its as-built grains up to about 800–1000 °C, and new grains appeared only at about 1100 °C; heavily cold-rolled 316L recrystallizes near 800 °C. In another study, treatment at 1100–1200 °C cut its pitting potential in chloride solution by almost 300 mV. And even after solution treatment, L-PBF 17-4PH built from nitrogen-atomized powder met the H900 hardness requirement only when it was aged near 680 °C, not at the standard 482 °C.
 
-The schedules themselves are sound. They were developed for wrought metal: recrystallized, chemically uniform and close to equilibrium. A powder bed fusion part starts somewhere else, with sub-micrometre solidification cells, dense dislocations, locked-in residual stress, long columnar grains, fine oxide particles instead of sulfides, and a phase balance far from equilibrium. The same cycle can therefore do more than expected, less, or harm.
+The wrought metals heat treatment routes were developed for recrystallized, chemically uniform and close to equilibrium material. A powder bed fusion part starts somewhere else, with sub-micrometre solidification cells, dense dislocations, locked-in residual stress, long columnar grains, fine oxide particles instead of sulfides, and a phase balance far from equilibrium. The same cycle can therefore do more than expected, less, or harm.
 
 So the first question is what the part is like as built, and the second is what it has to do in service. This map is organized around those two questions.
 
