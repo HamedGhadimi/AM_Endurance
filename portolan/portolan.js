@@ -119,7 +119,7 @@ async function openMap(m,redo){M=m;busy=true;M.colors=uniq(M.elements.map(e=>e.c
 /* Descriptions: **bold**, "- " lists, and a heading where a paragraph opens with **Name:** or NAME. */
 function bold(t,p){t.split(/\*\*(.+?)\*\*/).forEach((x,i)=>{if(x)i%2?h('b',x,p):p.append(x)});return p}
 function text(t,b){let u=null;String(t||'').split(/\n/).forEach(q=>{q=q.trim();if(!q){u=null;return}
- if(/^[-•] /.test(q)){u||=h('ul',null,b,'dots');bold(q.slice(2),h('li',null,u));return}u=null;
+ if(/^[-•+] /.test(q)){u||=h('ul',null,b,'dots');bold(q.slice(2),h('li',null,u));return}u=null;
  const m=q.match(/^\*\*([^*]+?):\*\*\s*(.*)$/),c=!m&&q.match(/^([A-Z][A-Z &/-]{3,40})[.:]\s+(.*)$/);
  if(m){h('h3',m[1],b);if(m[2])bold(m[2],h('p',null,b))}else if(c){const z=c[1].toLowerCase();h('h3',(z[0].toUpperCase()+z.slice(1)).replace(/\bam\b/i,'AM'),b);bold(c[2],h('p',null,b))}else bold(q,h('p',null,b))})}
 
