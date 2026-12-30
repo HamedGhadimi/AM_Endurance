@@ -22,7 +22,12 @@ claude.ai Project; each session Hamed pastes a brief.
 - Never change the visible body text of articles in `_posts/`. Front
   matter and non-visible markup change only when a brief says so.
 - Use only plugins supported by GitHub Pages.
-- Before deleting any file, list it and wait for confirmation.
+- Hamed delivers new files in one folder, `_incoming/`, in the repo
+  root. Copy each file to its place, check that the copies are
+  identical, then delete `_incoming/` without asking. Articles go in
+  `_posts/`. The repo root must end each session with no leftover
+  files. For any other deletion, list the files and wait for
+  confirmation.
 - Explain changes briefly in plain language.
 - Before any Ruby/bundle command in the shell, run
   `eval "$(rbenv init - zsh)"` (in the same shell invocation).
@@ -41,11 +46,14 @@ claude.ai Project; each session Hamed pastes a brief.
 - Navigation: Maps (/maps/), About (/about/), Subscribe (LinkedIn
   newsletter: https://www.linkedin.com/newsletters/am-endurance-7325356841809375233/).
 - Planned URLs: /maps/, /series/melt-pool/, /series/inspection/,
+  /series/as-built-microstructure/, /series/heat-treatment/,
   /about/, /about/project/. Article permalinks never
   change (except an approved typo fix, always with a redirect).
-- Series (in `_data/series.yml`): two, Melt Pool and Inspection &
-  Characterization. A series is a deliberately designed reading
-  sequence only; do not create one just to group related maps.
+- Series (in `_data/series.yml`): four, Melt Pool, Inspection &
+  Characterization, As-Built Microstructure, and Post-Build Heat
+  Treatment. The last two cover stainless steels, titanium, aluminum
+  and nickel alloys, in that order. A series is a deliberately designed
+  reading sequence only; do not create one just to group related maps.
   Planned maps that belong to no series go in the `planned:` list of
   their topic in `_data/topics.yml` (shown under "Coming soon" on /maps/).
 - Topics, exactly one per map in `categories`: Feedstock, Process
@@ -57,5 +65,6 @@ claude.ai Project; each session Hamed pastes a brief.
   ([Process]) — [Subtitle]", plus a `short_title` field. Use EB-PBF,
   never EBM.
 - Front-matter fields for maps: title, short_title, excerpt,
-  categories, tags, series, series_order, kumu_url, pdf_url,
+  categories, tags, series, series_order, map_url (Portolan maps) or
+  kumu_url (Kumu maps), pdf_url,
   header (overlay_image, teaser, og_image), last_modified_at.
